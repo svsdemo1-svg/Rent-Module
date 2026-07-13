@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RentFlow",
+  "description": "Smart Commercial Property \u0026 Rental Management system for organizations that own multiple commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
